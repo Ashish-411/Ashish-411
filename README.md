@@ -14,7 +14,11 @@ ___
 ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=flat-square&logo=postgresql&logoColor=white)![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat-square&logo=mysql&logoColor=white)![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat-square&logo=mongodb&logoColor=white)![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat-square&logo=Canva&logoColor=white)![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat-square&logo=git&logoColor=white)
   
 #  GitHub Stats:
-![GitHub metrics](./github-metrics.svg)
+![GitHub stats](./profile/stats.svg)<br/>
+![GitHub contribution streak](./profile/streak.svg)<br/>
+![Top languages](./profile/top-langs.svg)
+
+Cards refresh automatically every six hours and can also be refreshed manually from the **Update GitHub stats** workflow.
  
 
 ---
